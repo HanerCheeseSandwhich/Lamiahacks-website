@@ -3,17 +3,80 @@
   <head>
     <title>Page Title</title>
   </head>
-  <body style="background-color:rgb(25, 125, 128);">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .bg {
+      width: 100%;
+      height:auto;
+      display:block;
+      position: relative;
+      z-index: 1;
+    }
+    .content {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 2;
+      padding: 40px;
+      box-sizing: border-box;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      
+    }
+  </style>
+  <body>
+    <img src="background.jpg" class="bg">
+<div class="content">
   <h1>
   Lamiahacks
   </h1>
+  
 
   <div>
+   
+    <p>** placeholder for logo</p>
+
       <p>Free hackathon for teens 13-18</p>
        <p> Outautahi, Christchurch</p>
         <p>April School holidays</p>
+        <p>Hardware & Software</p>
+        <p>Beginner friendly</p>
+        <p> </p>
+        <p> </p>
       
   </div>
+  <div class="signup">
+    <a  href="https://luma.com/ebmx676v" class="signup"> Sign Up!</a>
+    <style>
+      .signup {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #94c4f1;
+        text-decoration:none;
+        color:aquamarine;
+        border-radius: 5px;
+        font-family: 'Courier New', Courier, monospace;
+        width: auto;
+        margin-right: 0;
+        margin-left: auto;
+        width: fit-content;
 
+      }
+      .signup:hover {
+        background-color: blanchedalmond;
+        color: rgb(255, 184, 225);
+
+      }
+    </style>
+  </div>
+</div>
   </body>
 </html>
